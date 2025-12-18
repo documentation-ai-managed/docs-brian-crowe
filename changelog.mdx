@@ -1,0 +1,116 @@
+---
+title: Update History
+description: A record of recent updates to university policies, resources, and website improvements for students.
+---
+
+## Overview
+
+Stay informed about changes at the University of Waikato. You access the latest policy updates, new resources, website enhancements, and academic announcements here. Review recent releases to understand impacts on your studies and campus experience.
+
+<Callout kind="info">
+  Check this page regularly or subscribe to the student newsletter for notifications on critical changes.
+</Callout>
+
+## Recent Releases
+
+<Update label="2024-10-15" description="v2.1.0" tags={["feature", "improvement"]}>
+## New Features
+
+- Added interactive enrolment checklist in the student portal
+- Introduced new mental health resources page with 24/7 support links
+
+## Improvements
+
+- Enhanced campus map with real-time shuttle bus tracking
+- Updated policy documents with clearer language on academic integrity
+
+## Bug Fixes
+
+- Fixed login issues for international students on mobile devices
+</Update>
+
+<Update label="2024-09-20" description="v2.0.0" tags={["feature", "breaking"]}>
+## New Features
+
+- Launched AI-powered study planner tool for personalised timetables
+- Added Maori language support across key resource pages
+
+## Breaking Changes
+
+- Revised enrolment deadlines; you now submit applications by `{YYYY-MM-DD}` format via the portal
+
+## Improvements
+
+- Redesigned library booking system for faster reservations
+</Update>
+
+<Update label="2024-08-10" description="v1.9.0" tags={["bugfix", "improvement"]}>
+## Bug Fixes
+
+- Resolved scholarship application form validation errors
+- Corrected outdated campus event calendar dates
+
+## Improvements
+
+- Optimised website load times by `>30%` for better mobile experience
+- Streamlined feedback submission process with new categories
+</Update>
+
+## Stay Informed
+
+Follow these steps to receive updates directly.
+
+<Steps>
+  <Step title="Subscribe to Newsletter" icon="mail">
+    Visit the [student portal](https://portal.waikato.ac.nz) and enable email notifications.
+  </Step>
+  <Step title="Join Student Groups" icon="users">
+    Connect via the Waikato Students' Union app for peer announcements.
+  </Step>
+  <Step title="Check Portal Dashboard" icon="dashboard">
+    Log in daily to view personalised alerts.
+  </Step>
+</Steps>
+
+## Resources by Category
+
+<Columns cols={3}>
+  <Card title="Policies" icon="book-open" href="/policies">
+    Review enrolment and academic policies.
+  </Card>
+  <Card title="Campus Life" icon="home" href="/campus-life">
+    Explore facilities and events.
+  </Card>
+  <Card title="Support Services" icon="shield" href="/support">
+    Access counselling and career advice.
+  </Card>
+</Columns>
+
+<Tabs>
+  <Tab title="Undergraduates" icon="graduation-cap">
+    New timetable builder helps you plan courses efficiently.
+
+    <CodeGroup tabs="Portal Config">
+    ````javascript
+    // Sample portal config for timetable export
+    const timetable = {
+      courses: ['MATH101', 'ENGG102'],
+      semester: '2024B'
+    };
+    console.log(JSON.stringify(timetable));
+    ````
+    ````python
+    # Export to calendar
+    timetable = {"courses": ["MATH101", "ENGG102"], "semester": "2024B"}
+    print(timetable)
+    ````
+    </CodeGroup>
+  </Tab>
+  <Tab title="Postgraduates" icon="award">
+    Updated thesis submission guidelines now support `{PDF}` uploads up to 50MB.
+  </Tab>
+</Tabs>
+
+<Expandable title="Upcoming Academic Updates" default-open="false">
+  Prepare for 2025 trimester changes, including new hybrid learning options. Monitor this page for detailed announcements in November.
+</Expandable>
